@@ -1,0 +1,101 @@
+{
+  "classes": {
+    "Diet_1": "Vegetables: (Broccoli, Carrots, Spinach, Lettuce, Onion); Protein Intake: (Cheese, Cattoge cheese, Skim Milk, Law fat Milk, and Baru Nuts); Juice: (Fruit Juice, Aloe vera juice, Cold-pressed juice, and Watermelon juice)",
+    "Diet_2": "Vegetables: (Carrots, Sweet Potato, Lettuce); Protein Intake: (Red meats, poultry, fish, eggs, dairy products, legumes, and nuts); Juice: (Fruit juice, watermelon juice, carrot juice, apple juice and mango juice)",
+    "Diet_3": "Vegetables: (Carrots, Sweet Potato, and Lettuce); Protein Intake: (Red meats, poultry, fish, eggs, dairy products, legumes, and nuts); Juice: (Fruit juice, watermelon juice, carrot juice, apple juice and mango juice)",
+    "Diet_4": "Vegetables: (Garlic, Mushroom, Green Papper, Icebetg Lettuce); Protein Intake: (Baru Nuts, Beech Nuts, Hemp Seeds, Cheese Spandwich); Juice: (Apple Juice, Mango juice,and Beetroot juice)",
+    "Diet_5": "Vegetables: (Garlic, Roma Tomatoes, Capers and Iceberg Lettuce); Protein Intake: (Cheese Standwish, Baru Nuts, Beech Nuts, Squash Seeds, and Mixed Teff); Juice: (Apple juice, beetroot juice and mango juice)",
+    "Diet_6": "Vegetables: (Garlic, Roma Tomatoes, Capers, Green Papper, and Iceberg Lettuce); Protein Intake: (Cheese Sandwich, Baru Nuts, Beech Nuts, Squash Seeds, Mixed Teff, peanut butter, and jelly sandwich); Juice: (Apple juice, beetroot juice, and mango juice)",
+    "Diet_7": "Vegetables: (Garlic, mushroon, green papper and water chestnut);Protein Intake: ( Baru Nuts, Beech Nuts, and black walnut); Juice : (Apple juice, Mango, and Beetroot Juice)",
+    "Diet_8": "Vegetables: (Garlic, mushroon, green papper);Protein Intake: ( Baru Nuts, Beech Nuts, and Hemp Seeds); Juice : (Apple juice, Mango, and Beetroot Juice)",
+    "Diet_9": "Vegetables: (Mixed greens, cherry tomatoes, cucumbers, bell peppers, carrots, celery, bell peppers);Protein Intake: (Chicken, fish, tofu, or legumes); Juice : (Green juice,kale, spinach, cucumber, celery, and apple)",
+    "Diet_10": "Vegetables: (Tomatoes, Garlic, leafy greens, broccoli, carrots, and bell peppers); Protein Intake: (poultry, fish, tofu, legumes, and low-fat dairy products); Juice: (Apple juice, beetroot juice and mango juice)"
+  },
+  "class_counts": [
+    {
+      "kelas_kode": "Diet_1",
+      "jumlah": 2507,
+      "persentase": 17.226688655260084
+    },
+    {
+      "kelas_kode": "Diet_2",
+      "jumlah": 422,
+      "persentase": 2.8997457568886142
+    },
+    {
+      "kelas_kode": "Diet_3",
+      "jumlah": 422,
+      "persentase": 2.8997457568886142
+    },
+    {
+      "kelas_kode": "Diet_4",
+      "jumlah": 5038,
+      "persentase": 34.6182917611489
+    },
+    {
+      "kelas_kode": "Diet_5",
+      "jumlah": 844,
+      "persentase": 5.7994915137772285
+    },
+    {
+      "kelas_kode": "Diet_6",
+      "jumlah": 1688,
+      "persentase": 11.598983027554457
+    },
+    {
+      "kelas_kode": "Diet_7",
+      "jumlah": 844,
+      "persentase": 5.7994915137772285
+    },
+    {
+      "kelas_kode": "Diet_8",
+      "jumlah": 844,
+      "persentase": 5.7994915137772285
+    },
+    {
+      "kelas_kode": "Diet_9",
+      "jumlah": 1100,
+      "persentase": 7.558578987150416
+    },
+    {
+      "kelas_kode": "Diet_10",
+      "jumlah": 844,
+      "persentase": 5.7994915137772285
+    }
+  ],
+  "rf_params": {
+    "class_weight": "balanced_subsample",
+    "max_depth": null,
+    "max_features": null,
+    "min_samples_leaf": 1,
+    "n_estimators": 200
+  },
+  "dt_params": {
+    "class_weight": "balanced",
+    "criterion": "entropy",
+    "max_depth": null,
+    "min_samples_leaf": 1
+  },
+  "n_raw": 14589,
+  "n_clean": 14553,
+  "n_profiles": 12014,
+  "n_train": 11653,
+  "n_test": 2900,
+  "overlap": {
+    "Random split (paper)": {
+      "baris_uji": 2911.0,
+      "profil_pernah_muncul_di_train": 790.0,
+      "persen": 27.138440398488488,
+      "profil_sama_target_sama": 763.0,
+      "profil_sama_target_beda": 27.0
+    },
+    "Group-aware (utama)": {
+      "baris_uji": 2900.0,
+      "profil_pernah_muncul_di_train": 0.0,
+      "persen": 0.0,
+      "profil_sama_target_sama": 0.0,
+      "profil_sama_target_beda": 0.0
+    }
+  },
+  "sklearn_version": "1.6.1"
+}
