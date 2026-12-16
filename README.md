@@ -8,6 +8,8 @@ Nama Anggota Kelompok :
 
 # 🥗 NutriMatch — Sistem Rekomendasi Diet Berbasis Machine Learning
 
+📱Link Sistem : https://atika-adelia-tubes-ml-nutrimatch-nutrimatch-appapp-kxp6jl.streamlit.app/ 
+
 NutriMatch merupakan proyek **Tugas Besar Machine Learning** yang dikembangkan sebagai aplikasi rekomendasi diet berbasis machine learning. Proyek ini menyediakan antarmuka web menggunakan Streamlit untuk mengakses fitur rekomendasi diet, melihat performa model, dan membaca informasi mengenai model yang digunakan.
 
 > **Catatan dokumentasi:** README ini disusun berdasarkan struktur proyek dan potongan kode aplikasi yang telah terlihat. Rincian dataset, tahapan preprocessing, fitur input, pembagian data, konfigurasi eksperimen, serta hasil evaluasi perlu disesuaikan dengan isi notebook dan kode training sebelum dipublikasikan sebagai dokumentasi final.
