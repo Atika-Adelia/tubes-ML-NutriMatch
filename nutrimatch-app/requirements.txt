@@ -1,6 +1,7 @@
-streamlit>=1.50
-plotly
-pandas
+streamlit
 numpy
-joblib
+pandas
+plotly
 scikit-learn==1.6.1
+joblib
+scipy
